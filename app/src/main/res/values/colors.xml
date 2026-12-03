@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand & Theme Colors -->
+    <color name="primary">#1D64ED</color>
+    <color name="primary_dark">#1248B8</color>
+    <color name="primary_light">#DBEAFE</color>
+    <color name="secondary">#059669</color>
+    <color name="secondary_dark">#047857</color>
+    <color name="secondary_light">#D1FAE5</color>
+    <color name="accent_orange">#EA580C</color>
+    <color name="accent_orange_light">#FFEDD5</color>
+    <color name="accent_teal">#0D9488</color>
+    <color name="accent_teal_light">#CCFBF1</color>
+
+    <!-- Neutral Colors -->
+    <color name="background">#F8FAFC</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F1F5F9</color>
+    <color name="outline">#CBD5E1</color>
+    <color name="outline_light">#E2E8F0</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Typography Colors -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#334155</color>
+    <color name="text_muted">#64748B</color>
+    <color name="text_on_dark">#FFFFFF</color>
+
+    <!-- Attendance Status Colors -->
+    <color name="status_hadir">#059669</color>
+    <color name="status_hadir_bg">#D1FAE5</color>
+    <color name="status_terlambat">#D97706</color>
+    <color name="status_terlambat_bg">#FEF3C7</color>
+    <color name="status_izin">#2563EB</color>
+    <color name="status_izin_bg">#DBEAFE</color>
+    <color name="status_sakit">#7C3AED</color>
+    <color name="status_sakit_bg">#EDE9FE</color>
+    <color name="status_alpa">#DC2626</color>
+    <color name="status_alpa_bg">#FEE2E2</color>
+
+    <!-- Role Accents -->
+    <color name="role_admin">#1D64ED</color>
+    <color name="role_guru">#059669</color>
+    <color name="role_siswa">#0D9488</color>
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "783903297731",
+    "project_id": "sihadirv2",
+    "storage_bucket": "sihadirv2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:783903297731:android:0b23dfc0f8a3dde9255276",
+        "android_client_info": {
+          "package_name": "com.smpn2wanadadi.sihadir"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATxZLxtaXOzASoGySH22q9TUrzK0MpeZs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,62 @@
+<resources>
+    <string name="app_name">SiHadir</string>
+    <string name="app_tagline">Sistem Absensi Siswa Berbasis Lokasi</string>
+    <string name="school_name_default">SMP Negeri 2 Wanadadi</string>
+    <string name="school_city_default">Banjarnegara, Jawa Tengah</string>
+    
+    <!-- Autentikasi -->
+    <string name="login_title">Masuk ke SiHadir</string>
+    <string name="login_subtitle">Silakan masuk menggunakan akun sekolah Anda</string>
+    <string name="identifier_hint">NIS / NIP / Email</string>
+    <string name="password_hint">Kata Sandi</string>
+    <string name="remember_me">Ingat Saya</string>
+    <string name="forgot_password">Lupa Password?</string>
+    <string name="btn_login">Masuk</string>
+    <string name="login_progress">Memproses login...</string>
+    <string name="error_empty_identifier">NIS / NIP / Email tidak boleh kosong</string>
+    <string name="error_empty_password">Kata sandi tidak boleh kosong</string>
+    
+    <!-- Lupa Password Dialog -->
+    <string name="forgot_password_title">Permintaan Reset Password</string>
+    <string name="forgot_password_desc">Kirim permintaan reset password ke admin sekolah dengan mengisi NIS / NIP / Email dan catatan.</string>
+    <string name="catatan_hint">Catatan / Alasan (Opsional)</string>
+    <string name="btn_send_request">Kirim Permintaan</string>
+    
+    <!-- Navigasi & Header -->
+    <string name="menu_dashboard">Dashboard</string>
+    <string name="menu_absensi">Presensi</string>
+    <string name="menu_laporan">Laporan</string>
+    <string name="menu_profil">Profil</string>
+    <string name="logout">Keluar</string>
+    <string name="logout_confirmation">Apakah Anda yakin ingin keluar dari aplikasi?</string>
+    
+    <!-- Status Presensi -->
+    <string name="status_hadir">Hadir</string>
+    <string name="status_terlambat">Terlambat</string>
+    <string name="status_izin">Izin</string>
+    <string name="status_sakit">Sakit</string>
+    <string name="status_alpa">Alpa</string>
+    <string name="status_belum_absen">Belum Absen</string>
+    
+    <!-- Aksi Presensi -->
+    <string name="btn_absen_masuk">Absen Masuk</string>
+    <string name="btn_absen_pulang">Absen Pulang</string>
+    <string name="btn_ajukan_izin">Ajukan Izin / Sakit</string>
+    
+    <!-- Umum -->
+    <string name="simpan">Simpan</string>
+    <string name="batal">Batal</string>
+    <string name="hapus">Hapus</string>
+    <string name="ubah">Ubah</string>
+    <string name="tutup">Tutup</string>
+    <string name="cari">Cari</string>
+    <string name="export_pdf">Export PDF</string>
+    <string name="bagikan">Bagikan</string>
+    <string name="buka">Buka</string>
+    
+    <!-- Versi & Hak Cipta -->
+    <string name="app_version_label">V2.5.0</string>
+    <string name="app_copyright">@TIM IT Kelompok 3</string>
+    <string name="app_institution">STIMIK Tunas Bangsa Banjarnegara</string>
+    <string name="app_copyright_full">© @TIM IT Kelompok 3 - STIMIK Tunas Bangsa Banjarnegara</string>
+</resources>
